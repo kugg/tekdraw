@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+.DS_Store
+/log
+/tds420a-font.png
+/preview.png
+/planet.png
+/ready.png
+/title.png
